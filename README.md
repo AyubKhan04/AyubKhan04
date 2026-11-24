@@ -22,4 +22,4 @@ My best work is pinned below 👇 Each repo has a README explaining the problem,
 the approach and the results.
 
 ### 📫 Reach me
-[LinkedIn](#) · ayubmkkhan1@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ayub-khan-02060730b/) · ayubmkkhan1@gmail.com
