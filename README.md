@@ -1,25 +1,18 @@
-# Hi, I'm Ayub Khan 👋
+<a href="https://ayubkhan04.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/character-night.svg">
+    <img src="cards/character-day.svg" width="840" alt="Ayub Khan, Data Analyst and AI Engineer in Chennai, India. Main stack: Python, SQL, FastAPI, React, Next.js, Gemini and Claude APIs. Specialty: LLM apps, ML recommenders, data pipelines and QA automation. Founder's Office Intern at Zudu AI. B.Tech in AI and Data Science, MIT, Anna University, 2026.">
+  </picture>
+</a>
 
-AI & Data Science engineer who enjoys turning messy data into clear decisions.
-I build across the full stack of data work: collecting and cleaning data, analysis,
-machine learning, and the APIs and dashboards that put it in people's hands.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="cards/quests-night.svg">
+  <img src="cards/quests-day.svg" width="840" alt="Quest log. Active: Founder's Office Intern at Zudu AI, testing AI voice agents and automating tests with Playwright. Completed: AI/ML Intern at Harpy Aerospace, building TensorFlow recommenders. Open to Data Analyst and AI Engineer roles. Also shows GitHub stats, updated daily, and achievements: 2 deployed full-stack apps, 250+ automated tests, LLM apps, ML recommendation models, multilingual QA, 880+ leads sourced and 590+ CXO cold calls.">
+</picture>
 
-### 💡 What I work on
-- **Data analytics & BI:** dashboards and insights that answer real business questions
-- **Machine learning:** recommendation systems, NLP, speech and computer vision
-- **AI products:** testing, evaluating and improving conversational AI systems
-- **Fintech & risk:** using alternative data to spot financial stress early
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="cards/inventory-night.svg">
+  <img src="cards/inventory-day.svg" width="840" alt="Skills. Languages: Python, SQL, TypeScript, JavaScript, C++. AI: Gemini, Claude, TensorFlow, prompt engineering. Web: FastAPI, React, Next.js, Tailwind, Flask. Data: Pandas, NumPy, Power BI, Excel. Databases: PostgreSQL, MySQL, SQLite, MongoDB. Tools: Playwright, Postman, Git, GitHub Actions, Vercel. Business: Close CRM, Apollo, Sales Navigator.">
+</picture>
 
-### 🧰 Tools I use
-**Languages:** Python, SQL, C++
-**Data & BI:** Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel
-**ML/AI:** TensorFlow, scikit-learn, Whisper, OpenCV
-**Web & DB:** Flask, FastAPI, Streamlit, MySQL, MongoDB
-**Tools:** Git, VS Code, Google Colab
-
-### 📂 Projects
-My best work is pinned below 👇 Each repo has a README explaining the problem,
-the approach and the results.
-
-### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/ayub-khan-02060730b/) · ayubmkkhan1@gmail.com
+🎮 **[Walk around my pixel town portfolio](https://ayubkhan04.github.io)** · 💼 [LinkedIn](https://www.linkedin.com/in/ayub-khan-02060730b/) · ✉️ [ayubmkkhan1@gmail.com](mailto:ayubmkkhan1@gmail.com)
