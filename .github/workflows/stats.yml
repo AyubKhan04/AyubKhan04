@@ -1,0 +1,43 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *'      # every day at 00:00 UTC (5:30 AM in India)
+  workflow_dispatch:          # the "Run workflow" button
+  push:
+    branches: [main, pixel-profile]
+    paths: ['scripts/**']     # redraw the cards after you edit their text
+
+permissions:
+  contents: write             # lets the workflow save the new cards
+
+concurrency:
+  group: update-stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/update_stats.py
+          python3 scripts/character_card.py
+          python3 scripts/inventory_card.py
+
+      - name: Save them if anything changed
+        run: |
+          git add cards
+          if git diff --cached --quiet; then
+            echo "Nothing changed today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile stats"
+          git pull --rebase
+          git push
