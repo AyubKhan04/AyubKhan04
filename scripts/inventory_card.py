@@ -7,9 +7,10 @@ PAL = {'k': '#2b2b36', 'w': '#ffffff', 'r': '#d9503f', 'o': '#e0913a', 'y': '#ff
 ROWS = [
     [('Python', 'snake'), ('SQL', 'table'), ('TypeScript', 'ts'), ('JavaScript', 'js'), ('C++', 'cpp')],
     [('Gemini', 'gem'), ('Claude', 'bubble'), ('TensorFlow', 'net'), ('Prompt eng.', 'scroll')],
-    [('FastAPI', 'bolt'), ('React', 'atom'), ('Next.js', 'arrow'), ('Tailwind', 'wind'), ('Flask', 'flask')],
+    [('FastAPI', 'bolt'), ('Flask', 'flask'), ('Spring Boot', 'boot'), ('JWT', 'key')],
+    [('React', 'atom'), ('Next.js', 'arrow'), ('Tailwind', 'wind')],
     [('Pandas', 'panda'), ('NumPy', 'cube'), ('Power BI', 'bars'), ('Excel', 'sheet')],
-    [('PostgreSQL', 'db_b'), ('MySQL', 'db_o'), ('SQLite', 'db_c'), ('MongoDB', 'leaf'), ('JWT', 'key')],
+    [('PostgreSQL', 'db_b'), ('MySQL', 'db_o'), ('SQLite', 'db_c'), ('MongoDB', 'leaf')],
     [('Playwright', 'masks'), ('Postman', 'letter'), ('Git', 'branch'), ('GitHub Actions', 'gear'), ('Vercel', 'rocket')],
     [('Close CRM', 'phone'), ('Apollo', 'moonship'), ('Sales Nav', 'compass')],
 ]
@@ -33,6 +34,7 @@ ICONS = {
     'bars': '.......yy.|.......yy.|....oo.yy.|....oo.yy.|....oo.yy.|.nn.oo.yy.|.nn.oo.yy.|.nn.oo.yy.|SSSSSSSSSS|..........',
     'sheet': 'GGGGGGGGGG|GggggggggG|GGGGGGGGGG|GwwGwwGwwG|GGGGGGGGGG|GwwGwwGwwG|GGGGGGGGGG|GwwGggGwwG|GGGGGGGGGG|..........',
     'leaf': '....gg....|...ggGg...|..gggGgg..|..gggGggg.|.ggggGggg.|.ggggGggg.|..gggGggg.|..gggGgg..|....nG....|....n.....',
+    'boot': '.gg..gg...|.ggggGg...|...gG.....|.nnnnn....|.noonn....|.noonn....|.noonnnn..|.nooonnnn.|.nnnnnnnn.|.kkkkkkkk.',
     'key': '..yyyy....|.yyyyyy...|yyy..yyy..|yyy..yyy..|.yyyyyy...|..yyyyy...|.....oyy..|......oyyy|.....yyoyy|......y.oo',
     'masks': 'gggggg....|gkggkg....|ggggggrrrr|gkkkkgrkrk|.ggggrrrrr|..ggrrrrrr|....rrkkkr|....rkrrrk|.....rrrr.|..........',
     'letter': '..........|oooooooooo|oyoooooooo|ooyooooyoo|oooyooyooo|ooooyyoooo|oooooooooo|oooooooooo|oooooooooo|..........',

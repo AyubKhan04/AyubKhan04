@@ -12,7 +12,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="cards/inventory-night.svg">
-  <img src="cards/inventory-day.svg" width="840" alt="Skills. Languages: Python, SQL, TypeScript, JavaScript, C++. AI: Gemini, Claude, TensorFlow, prompt engineering. Web: FastAPI, React, Next.js, Tailwind, Flask. Data: Pandas, NumPy, Power BI, Excel. Databases: PostgreSQL, MySQL, SQLite, MongoDB. Authentication: JWT. Tools: Playwright, Postman, Git, GitHub Actions, Vercel. Business: Close CRM, Apollo, Sales Navigator.">
+  <img src="cards/inventory-day.svg" width="840" alt="Skills. Languages: Python, SQL, TypeScript, JavaScript, C++. AI: Gemini, Claude, TensorFlow, prompt engineering. Backend: FastAPI, Flask, Spring Boot, JWT. Frontend: React, Next.js, Tailwind. Data: Pandas, NumPy, Power BI, Excel. Databases: PostgreSQL, MySQL, SQLite, MongoDB. Tools: Playwright, Postman, Git, GitHub Actions, Vercel. Business: Close CRM, Apollo, Sales Navigator.">
 </picture>
 
 🎮 **[Walk around my pixel town portfolio](https://ayubkhan04.github.io)** · 💼 [LinkedIn](https://www.linkedin.com/in/ayub-khan-02060730b/) · ✉️ [ayubmkkhan1@gmail.com](mailto:ayubmkkhan1@gmail.com)
