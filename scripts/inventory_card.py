@@ -9,7 +9,7 @@ ROWS = [
     [('Gemini', 'gem'), ('Claude', 'bubble'), ('TensorFlow', 'net'), ('Prompt eng.', 'scroll')],
     [('FastAPI', 'bolt'), ('React', 'atom'), ('Next.js', 'arrow'), ('Tailwind', 'wind'), ('Flask', 'flask')],
     [('Pandas', 'panda'), ('NumPy', 'cube'), ('Power BI', 'bars'), ('Excel', 'sheet')],
-    [('PostgreSQL', 'db_b'), ('MySQL', 'db_o'), ('SQLite', 'db_c'), ('MongoDB', 'leaf')],
+    [('PostgreSQL', 'db_b'), ('MySQL', 'db_o'), ('SQLite', 'db_c'), ('MongoDB', 'leaf'), ('JWT', 'key')],
     [('Playwright', 'masks'), ('Postman', 'letter'), ('Git', 'branch'), ('GitHub Actions', 'gear'), ('Vercel', 'rocket')],
     [('Close CRM', 'phone'), ('Apollo', 'moonship'), ('Sales Nav', 'compass')],
 ]
@@ -33,6 +33,7 @@ ICONS = {
     'bars': '.......yy.|.......yy.|....oo.yy.|....oo.yy.|....oo.yy.|.nn.oo.yy.|.nn.oo.yy.|.nn.oo.yy.|SSSSSSSSSS|..........',
     'sheet': 'GGGGGGGGGG|GggggggggG|GGGGGGGGGG|GwwGwwGwwG|GGGGGGGGGG|GwwGwwGwwG|GGGGGGGGGG|GwwGggGwwG|GGGGGGGGGG|..........',
     'leaf': '....gg....|...ggGg...|..gggGgg..|..gggGggg.|.ggggGggg.|.ggggGggg.|..gggGggg.|..gggGgg..|....nG....|....n.....',
+    'key': '..yyyy....|.yyyyyy...|yyy..yyy..|yyy..yyy..|.yyyyyy...|..yyyyy...|.....oyy..|......oyyy|.....yyoyy|......y.oo',
     'masks': 'gggggg....|gkggkg....|ggggggrrrr|gkkkkgrkrk|.ggggrrrrr|..ggrrrrrr|....rrkkkr|....rkrrrk|.....rrrr.|..........',
     'letter': '..........|oooooooooo|oyoooooooo|ooyooooyoo|oooyooyooo|ooooyyoooo|oooooooooo|oooooooooo|oooooooooo|..........',
     'branch': '.rr....rr.|rrrr..rrrr|.rr....rr.|.nn....nn.|.nn...nn..|.nnnnnn...|.nn.......|.rr.......|rrrr......|.rr.......',
