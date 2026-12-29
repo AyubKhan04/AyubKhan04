@@ -15,7 +15,6 @@ API = os.environ.get('GITHUB_GRAPHQL_URL') or 'https://api.github.com/graphql'
 
 PROFILE = '''query($login: String!, $after: String) {
   user(login: $login) {
-    contributionsCollection { contributionYears }
     repositories(first: 100, after: $after, ownerAffiliations: OWNER, privacy: PUBLIC) {
       totalCount
       pageInfo { hasNextPage endCursor }
@@ -26,8 +25,7 @@ PROFILE = '''query($login: String!, $after: String) {
 YEAR = '''query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
-      totalCommitContributions
-      contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+      contributionCalendar { totalContributions }
     }
   }
 }'''
@@ -56,16 +54,6 @@ def ask(query, tries=3, **variables):
         time.sleep(5 * (n + 1))
 
 
-def streak(days, today):
-    """Days in a row with a contribution. A quiet today doesn't break it, because the day isn't over."""
-    day = today if days.get(today.isoformat()) else today - dt.timedelta(1)
-    n = 0
-    while days.get(day.isoformat()):
-        n += 1
-        day -= dt.timedelta(1)
-    return n
-
-
 def top_languages(repos, keep=4):
     """Share of code by language, over public repos that aren't forks or this profile."""
     size = {}
@@ -81,23 +69,14 @@ def top_languages(repos, keep=4):
 
 def collect(today):
     user = ask(PROFILE, login=LOGIN, after=None)
-    years = user['contributionsCollection']['contributionYears']
     page = user['repositories']
     count, repos = page['totalCount'], page['nodes']
     while page['pageInfo']['hasNextPage']:
         page = ask(PROFILE, login=LOGIN, after=page['pageInfo']['endCursor'])['repositories']
         repos += page['nodes']
-    commits, this_year, days = 0, 0, {}
-    for y in sorted({*years, today.year}):
-        c = ask(YEAR, login=LOGIN, **{'from': f'{y}-01-01T00:00:00Z', 'to': f'{y}-12-31T23:59:59Z'})['contributionsCollection']
-        commits += c['totalCommitContributions']
-        if y == today.year:
-            this_year = c['contributionCalendar']['totalContributions']
-        for w in c['contributionCalendar']['weeks']:
-            for d in w['contributionDays']:
-                if d['date'].startswith(str(y)):
-                    days[d['date']] = d['contributionCount']
-    return dict(repos=count, commits=commits, contributions=this_year, streak=streak(days, today), languages=top_languages(repos))
+    year = ask(YEAR, login=LOGIN, **{'from': f'{today.year}-01-01T00:00:00Z', 'to': f'{today.year}-12-31T23:59:59Z'})
+    this_year = year['contributionsCollection']['contributionCalendar']['totalContributions']
+    return dict(repos=count, contributions=this_year, languages=top_languages(repos))
 
 
 def main():

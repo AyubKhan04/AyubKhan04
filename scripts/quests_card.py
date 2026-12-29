@@ -15,10 +15,8 @@ ACHIEVEMENTS = [
     '2 deployed full-stack apps', '250+ automated tests', 'LLM apps (Gemini and Claude)', 'ML recommendation models',
     'Multilingual QA (EN, HI, TA)', '880+ leads sourced', '590+ CXO cold calls',
 ]
-BARS = [('repos', 'Public repos', '#4f9be8'), ('commits', 'Total commits', '#57ad55'),
-        ('contributions', 'Contributions this year', '#e0913a'), ('streak', 'Current streak', '#e0604f')]
+BARS = [('repos', 'Public repos', '#4f9be8'), ('contributions', 'Contributions this year', '#e0913a')]
 LANG_COLOURS = ('#4f9be8', '#e0b43a', '#b06fd0', '#57ad55')
-SHORT = {'Jupyter Notebook': 'Jupyter'}
 STEPS = (5, 10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000)
 H = 784
 
@@ -53,7 +51,7 @@ def bar(g, x, y, w, v, colour, t):
 
 
 def card(mode, stats=None):
-    """stats: repos, commits, contributions, streak (numbers) and languages [(name, percent), ...]."""
+    """stats: repos, contributions (numbers) and languages [(name, percent), ...]."""
     stats = stats or {}
     t, night = THEMES[mode], mode == 'night'
     g = wood_card(H, t)
@@ -80,10 +78,10 @@ def card(mode, stats=None):
     y += 36
     for key, label, colour in BARS:
         v = stats.get(key)
-        shown = '-' if v is None else f'{v:,}' + ((' day' if v == 1 else ' days') if key == 'streak' else '')
+        shown = '-' if v is None else f'{v:,}'
         out += text(444, y, label, 27, t['text']) + text(796, y, shown, 27, t['text'], anchor='end')
         bar(g, 111, (y + 8) // U, 88, v or 0, colour, t)
-        y += 62
+        y += 70
     out += text(444, y + 4, 'Top languages', 27, t['text'])
     y += 12
     langs = stats.get('languages') or []
@@ -92,11 +90,11 @@ def card(mode, stats=None):
     for i, (name, pct) in enumerate(langs[:4]):
         n = 198 - x if i == len(langs[:4]) - 1 else max(2, round(86 * pct / total))
         g.r(x, y // U + 1, n, 3, LANG_COLOURS[i]); x += n
-        cx, cy = (444, 628)[i % 2], y + 48 + (i // 2) * 30
-        g.r(cx // U, (cy - 14) // U, 3, 3, LANG_COLOURS[i])
-        out += text(cx + 18, cy, f'{SHORT.get(name, name)[:10]} {pct}%', 25, t['text'])
+        cy = y + 56 + i * 36
+        g.r(111, (cy - 16) // U, 4, 4, LANG_COLOURS[i])
+        out += text(470, cy, name[:22], 27, t['text']) + text(796, cy, f'{pct}%', 27, t['text'], anchor='end')
     if not langs:
-        out += text(444, y + 48, 'Updates every day', 25, t['soft'])
+        out += text(444, y + 56, 'Updates every day', 27, t['soft'])
 
     y = mid + 16 + 40
     icon(g, 'trophy', 11, (y - 24) // U, t)
